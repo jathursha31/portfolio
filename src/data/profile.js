@@ -19,7 +19,7 @@ export const profile = {
   // PLACEHOLDER — set your LinkedIn profile URL here,
   // e.g. 'https://www.linkedin.com/in/your-handle'.
   // While it is null, LinkedIn buttons render in a muted "coming soon" state.
-  linkedin: null,
+  linkedin: 'https://www.linkedin.com/in/jathursha-nagarasha-9a9800388',
 
   // PLACEHOLDER — put your photo in /public (e.g. /public/profile.jpg)
   // and set the path here, e.g. '/profile.jpg'.
