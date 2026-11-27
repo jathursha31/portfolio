@@ -80,7 +80,7 @@ export default function ProjectCover({ project }) {
   const [a, b] = project.palette
   const Art = art[project.cover] ?? Pages
   if (project.image) {
-    return <img src={project.image} alt={`${project.title} screenshot`} loading="lazy" className="h-full w-full object-cover" />
+    return <img src={project.image} alt={`${project.title} screenshot`} loading="lazy" decoding="async" width="1440" height="1080" className="h-full w-full object-cover object-top" />
   }
   return (
     <svg viewBox="0 0 400 300" className="h-full w-full" role="img" aria-label={`${project.title} cover illustration`}>

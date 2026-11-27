@@ -14,7 +14,7 @@ export const projects = [
     tech: ['React', 'TypeScript', 'Express', 'MongoDB', 'Claude API'],
     github: 'https://github.com/jathursha31/flowboard',
     live: 'https://flowboard-mu-sooty.vercel.app/',
-    image: null,
+    image: '/projects/flowboard.png',
     cover: 'kanban',
     palette: ['#7c3aed', '#3b82f6'],
   },
