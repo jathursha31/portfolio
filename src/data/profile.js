@@ -24,7 +24,7 @@ export const profile = {
   // PLACEHOLDER — put your photo in /public (e.g. /public/profile.jpg)
   // and set the path here, e.g. '/profile.jpg'.
   // While it is null, a styled monogram is shown instead.
-  photo: null,
+  photo: '/profile.png',
 
   // Put your CV PDF in /public with this file name (or change the path).
   cvUrl: '/Jathursha-Nagarasha-CV.pdf',
